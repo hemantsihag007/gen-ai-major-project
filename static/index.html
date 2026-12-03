@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>CareerPilot AI · Resume Studio</title>
+<link rel="stylesheet" href="/static/style.css">
+<script src="/static/app.js" defer></script>
+</head>
+<body>
+<header class="top"><div class="brand"><span class="logo" aria-hidden="true">↗</span> CareerPilot <b>AI</b></div><nav aria-label="Workspace"><button type="button" data-page="studio" aria-current="page">Resume studio</button><button type="button" data-page="history">Saved reports</button></nav><span id="connection" class="connection">Connecting</span></header>
+<main>
+<section id="studio">
+<div class="hero"><div><p class="eyebrow">CAREER WORKSPACE</p><h1>Find your fit.</h1><p>Compare your resume with a role and see what to work on next.</p></div><button id="sample" class="secondary" type="button">Load sample <span aria-hidden="true">↗</span></button></div>
+<form id="analysis">
+<div class="workspace">
+<section class="card input-card"><div class="card-head"><span class="icon" aria-hidden="true">▤</span><div><h2>Your resume</h2><p>Upload a document or paste your resume text.</p></div></div>
+<label class="upload" for="resume-file"><strong>↑ &nbsp; Choose a file</strong><small>PDF, DOCX or TXT · up to 2 MB</small></label>
+<input class="visually-hidden" id="resume-file" type="file" name="file" accept=".pdf,.docx,.txt">
+<div class="file-row" id="file-row" hidden><span id="filename"></span><button id="remove-file" type="button">Remove</button></div>
+<label class="field" for="resume">Resume text</label><textarea id="resume" name="resume" maxlength="30000" placeholder="Paste your education, skills and projects…"></textarea>
+</section>
+<section class="card input-card"><div class="card-head"><span class="icon" aria-hidden="true">◎</span><div><h2>Target role</h2><p>Paste the job listing or technical requirements.</p></div></div>
+<label class="field" for="job">Job description</label><textarea id="job" name="job" maxlength="30000" placeholder="Paste the role description and required skills…"></textarea>
+</section>
+</div>
+<div class="action-row"><div><label for="mode">Analysis mode</label><select id="mode" name="mode"><option value="demo">Catalog demo</option><option value="ai">Multi-model AI</option></select><p id="mode-note">Uses a built-in technical skill catalog.</p></div><button class="primary" id="analyze">Analyze match <span aria-hidden="true">→</span></button></div>
+</form>
+<p id="feedback" role="status" aria-live="polite"></p>
+<section id="output" aria-label="Analysis results" hidden></section>
+<section id="trace" aria-label="Workflow log" hidden></section>
+</section>
+<section id="history" hidden><div class="hero"><div><p class="eyebrow">CAREER WORKSPACE</p><h1>Saved reports.</h1><p>Revisit the analyses confirmed in this browser.</p></div></div><div id="reports" aria-live="polite"></div></section>
+</main>
+<footer><span>CareerPilot AI</span><span>CSB312 · Generative AI Foundations</span></footer>
+</body>
+</html>
